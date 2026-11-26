@@ -1,4 +1,5 @@
 import sys, argparse
+from translator import toAssembler
 
 def compile(filename: str, output_file: str):
     try:
@@ -7,8 +8,7 @@ def compile(filename: str, output_file: str):
             print("Not a DrugLess file. Compiling anyway.")
     except Exception as e:
         print("Not a DrugLess file. Compiling anyway.")
-    print(filename)
-    print(output_file)
+    toAssembler(filename)
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(

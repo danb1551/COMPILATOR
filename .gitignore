@@ -1,3 +1,4 @@
 .ignore
 a.out
 executable
+.vscode
