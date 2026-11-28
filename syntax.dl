@@ -1,1 +1,3 @@
-print("")
+print("ffffffff")
+string(20) gg = "fff"
+print(gg)

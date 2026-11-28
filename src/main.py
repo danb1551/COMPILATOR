@@ -4,10 +4,10 @@ from translator import toAssembler
 def compile(filename: str, output_file: str):
     try:
         leng = len(filename.split("."))
-        if filename.split(".")[leng - 1]:
-            print("Not a DrugLess file. Compiling anyway.")
+        if not filename.split(".")[leng - 1] == "dl":
+            print("[WARN]: Not a DrugLess file. Compiling anyway.", file=sys.stderr)
     except Exception as e:
-        print("Not a DrugLess file. Compiling anyway.")
+        print(f"[ERROR]: {e}", file=sys.stderr)
     toAssembler(filename)
 
 if __name__ == "__main__":
